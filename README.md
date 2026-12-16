@@ -2,12 +2,19 @@
 
 A Windows desktop utility written in Go (`Golang`) for automated typing workflows, screen-region text typing, WPM speed control, tray/stealth controls, and self-updating via GitHub Releases.
 
-## Key Features
+## Features
 
-* **Automated & Screen-Region Typing:** Type text with configurable typing speed (WPM) and screen-region OCR support.
-* **Stealth & Parental Lock Controls:** PIN-protected visibility options (`02122026`), tray icon management (`Shell_NotifyIconW`), and Task Manager app visibility controls.
-* **Remote / LAN Controls & Soundboard:** LAN/hotspot soundboard and screen controller support with Windows `MCI` audio playback.
-* **GitHub Releases Auto-Updater:** Checks GitHub Releases for newer tagged builds (`v1`, `v2`, `v3`, `v4`, `v5`, `v6`, ...) and swaps in `AutoTyper.exe` on Windows.
+* **Flexible Typing Modes:** Supports long text blocks, on-screen OCR scanning (*Scan / Type*), word-by-word, letter-by-letter, and direct keyboard input.
+* **Human-Like Typing:** Configurable typing speed, start delay, and optional realistic typos with automatic Backspace correction.
+* **Custom Hotkeys & Controls:** Customizable Start/Stop hotkey (default `Shift + Home`) and Start/Resume options.
+* **Auto-Updater:** Automatically checks GitHub Releases on startup and installs new `.exe` updates with a single click.
+* **Custom Look:** Built-in wallpaper support and translucent Windows UI styling[cite: 3].
+
+## Installation & Usage
+
+1. Download the latest `AutoTyper.exe` from the [Releases](https://github.com/<NEW_USERNAME>/<NEW_REPO>/releases) page.
+2. Run `AutoTyper.exe` (accept the administrator prompt if required for typing into elevated windows).
+3. Configure your text, hotkey, and options, then press your hotkey (default `Shift + Home`) to start or stop typing[cite: 3].
 
 ## Releases & Auto-Update Setup
 
