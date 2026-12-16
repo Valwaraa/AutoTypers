@@ -1,6 +1,6 @@
 # AutoTyper
 
-A lightweight Windows desktop auto-typing utility written in Go, featuring customizable hotkeys, human-like typing cadence, screen text scanning, and automatic GitHub Releases updates.
+A lightweight Windows desktop auto-typing utility written in Go (`Golang`) for automated typing workflows,, featuring customizable hotkeys, human-like typing cadence, screen text scanning, and automatic GitHub Releases updates.
 
 ## Features
 
