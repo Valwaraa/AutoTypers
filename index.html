@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AutoTyper for Windows types saved text or words captured from your screen. Explore typing modes, hotkeys and setup.">
+  <title>AutoTyper — Keyboard automation for Windows</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body id="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="#home">
+        <svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" rx="10" fill="#7951ee"/>
+          <path d="M7 26 17 9h3l8 17h-5l-5-11-6 11zm9 0 2-4h3l2 4z" fill="white"/>
+        </svg>AutoTyper
+      </a>
+      <a href="#overview">Overview</a>
+      <a href="#docs">Documentation</a>
+      <a class="repo" href="https://github.com/Valwaraa/AutoTypers">GitHub ↗</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div>
+        <div class="label"><svg width="15" height="15" viewBox="0 0 15 15" fill="currentColor" aria-hidden="true"><path d="M0 0h7v7H0zm8 0h7v7H8zM0 8h7v7H0zm8 0h7v7H8z"/></svg> For Windows</div>
+        <h1 id="title">Type less.<br><span>Do more.</span></h1>
+        <p>Turn a block of text or words on your screen into keystrokes. Choose the pace and start with a single shortcut.</p>
+        <div class="actions">
+          <a class="primary" href="#docs">Get started <span aria-hidden="true">→</span></a>
+          <a class="secondary" href="https://github.com/Valwaraa/AutoTypers/releases">View releases ↗</a>
+        </div>
+      </div>
+      <div class="demo" hidden>
+        <div class="bar"><strong>Typing demo</strong><small>Interactive preview</small></div>
+        <div class="screen" aria-hidden="true"><span id="text"></span><i></i></div>
+        <div id="keys" aria-hidden="true"></div>
+        <div class="controls">
+          <label for="speed">Speed</label>
+          <input type="range" min="2" max="18" value="8" id="speed">
+          <output for="speed">8 chars/s</output>
+          <button type="button">▶ Play</button>
+        </div>
+        <span class="sr" role="status"></span>
+      </div>
+    </section>
+    <section id="overview">
+      <div class="label">Overview</div>
+      <h2>How AutoTyper works</h2>
+      <div class="grid">
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5M8 9h8m-4 0v7m-2 0h4"/></svg>
+          <h3>Choose your text</h3>
+          <p>Paste a saved reply or use Scan / Type to read text from an image with optical character recognition.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3v7m0 4v7m8-18v12m0 4v2m8-18v2m0 4v12"/><circle cx="4" cy="12" r="2"/><circle cx="12" cy="17" r="2"/><circle cx="20" cy="7" r="2"/></svg>
+          <h3>Set the pace</h3>
+          <p>Type word by word or letter by letter. Adjust the speed and add a delay to give yourself time to switch windows.</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M6 9h1m2 0h1m2 0h1m2 0h2M6 12h1m2 0h1m2 0h1m2 0h2M9 15h6"/></svg>
+          <h3>Start with a shortcut</h3>
+          <p>Use Shift + Home to start and stop typing in the active window. Pick a different hotkey if that shortcut is taken.</p>
+        </article>
+      </div>
+    </section>
+    <section id="docs">
+      <div><div class="label">Documentation</div><h2>Getting started</h2></div>
+      <div>
+        <details open><summary>01　Install AutoTyper</summary>
+          <p>Check <a href="https://github.com/Valwaraa/AutoTypers/releases">GitHub Releases</a> for <code>AutoTyper.exe</code>. If no release is listed, a download is not yet available here. Once published, download and run the Windows executable.</p>
+        </details>
+        <details><summary>02　Try your first shortcut</summary>
+          <p>Enter a short sentence in AutoTyper. Choose letter-by-letter mode and a slow speed. Click inside a blank Notepad document, then press <kbd>Shift</kbd> + <kbd>Home</kbd>. Press the same shortcut again to stop.</p>
+        </details>
+        <details><summary>03　Capture text from the screen</summary>
+          <p>Choose Scan / Type and select the area containing the text. Check the recognized words for mistakes before typing them into your destination window.</p>
+        </details>
+        <details><summary>04　Troubleshoot a shortcut</summary>
+          <p>Check the configured hotkey and start delay. If another app uses the same keys, assign a new combination and test it in Notepad.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer>AutoTyper for Windows <a href="#home">Back to top ↑</a></footer>
+</body>
+</html>
